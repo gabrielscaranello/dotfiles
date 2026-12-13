@@ -2,6 +2,6 @@
 return {
   "kylechui/nvim-surround",
   event = { "BufReadPre", "BufNewFile" },
-  version = "^3.0.0",
+  version = "^4.0.0",
   opts = {},
 }
