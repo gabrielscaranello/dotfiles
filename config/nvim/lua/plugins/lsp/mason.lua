@@ -58,7 +58,7 @@ local ensure_installed = {
 
   -- Proto
   "buf",
-  "pbls",
+  "protols",
 
   -- Yaml
   "yaml-language-server",
